@@ -82,3 +82,7 @@ This is a MIPS32 CPU implemented in Verilog.
   - EJTAG Instructions 0
 
 stay tuned...
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
