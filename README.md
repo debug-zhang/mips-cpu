@@ -1,5 +1,9 @@
 # MIPS CPU
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 This is a MIPS32 CPU implemented in Verilog.
 
 ## Features
